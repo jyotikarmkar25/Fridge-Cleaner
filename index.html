@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Effective and attractive fridge inventory manager. Decide the fate of your leftovers!">
+    <title>Fridge Cleaner | Manage Your Leftovers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>🧊 Fridge Cleaner</h1>
+    <p class="subtitle">DECIDE THE FATE OF YOUR LEFTOVERS</p>
+
+    <div class="container">
+        <div class="input-group">
+            <div class="input-row">
+                <input type="text" id="itemInput" placeholder="What's in the fridge?">
+                <input type="date" id="expiryInput">
+            </div>
+            <button class="add-btn" onclick="addItem()">Add to Inventory</button>
+        </div>
+
+        <ul id="itemList"></ul>
+    </div>
+
+    <audio id="sacrificeSound" src="https://www.soundjay.com/misc/sounds/drum-roll-1.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
